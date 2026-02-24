@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "141289870600",
+    "project_id": "healthguard-band",
+    "storage_bucket": "healthguard-band.firebasestorage.app",
+    "firebase_url": "https://healthguard-band-default-rtdb.firebaseio.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:141289870600:android:8c006b169761b058dc88bd",
+        "android_client_info": {
+          "package_name": "com.healthguard.healthguard"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "YOUR_FIREBASE_API_KEY_HERE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
